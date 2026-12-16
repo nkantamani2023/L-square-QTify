@@ -1,0 +1,23 @@
+
+.hero {
+  background-color: #121212;
+  height: 270px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 30px;
+  color: white;
+}
+
+.heroText h1 {
+  font-size: 32px;
+  font-weight: 600;
+  margin: 12px 0;
+}
+
+.heroImage img {
+  display: block;
+  width: 212px;
+  height: auto;
+}
