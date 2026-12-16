@@ -3,7 +3,13 @@ import React, { useState } from "react";
 import styles from "./Section.module.css";
 import Carousel from "../Carousel/Carousel";
 
-function Section({ title, data, renderItem }) {
+function Section({
+  title,
+  data,
+  renderItem,
+  showToggle = true,
+  headerContent,
+}) {
   const [showAll, setShowAll] = useState(false);
 
   return (
@@ -11,12 +17,20 @@ function Section({ title, data, renderItem }) {
       <div className={styles.sectionHeader}>
         <h2>{title}</h2>
 
-        <button onClick={() => setShowAll(!showAll)}>
-          {showAll ? "Collapse" : "Show all"}
-        </button>
+        {showToggle && (
+          <button onClick={() => setShowAll(!showAll)}>
+            {showAll ? "Collapse" : "Show all"}
+          </button>
+        )}
       </div>
 
-      {showAll ? (
+      {headerContent && (
+        <div className={styles.sectionTabs}>
+          {headerContent}
+        </div>
+      )}
+
+      {showAll && showToggle ? (
         <div className={styles.cardGrid}>
           {data.map((item) => renderItem(item))}
         </div>

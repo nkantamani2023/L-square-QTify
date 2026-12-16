@@ -8,6 +8,7 @@ import Card from "./components/Card/Card";
 import Section from "./components/Section/Section";
 
 import "./App.css";
+import Songs from "./components/Songs/Songs";
 
 function App() {
   const [topAlbums, setTopAlbums] = useState([]);
@@ -71,6 +72,7 @@ return (
         />
       )}
     />
+    <Songs />
   </div>
 );
 }
