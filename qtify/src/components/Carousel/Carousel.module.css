@@ -1,0 +1,42 @@
+
+.carousel {
+  position: relative;
+  width: 100%;
+}
+
+.carousel :global(.swiper) {
+  width: 100%;
+  overflow: hidden;
+}
+
+.carousel :global(.swiper-slide) {
+  height: auto;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.navigation {
+  position: absolute;
+  top: 40%;
+  transform: translateY(-50%);
+  z-index: 5;
+  width: 28px;
+  height: 28px;
+  border: none;
+  border-radius: 50%;
+  background-color: #34c94b;
+  color: white;
+  font-size: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.left {
+  left: -6px;
+}
+
+.right {
+  right: -6px;
+}

@@ -1,6 +1,6 @@
 
 .section {
-  padding: 40px 32px;
+  padding: 20px 32px;
   background-color: #121212;
   color: white;
 }
@@ -26,8 +26,53 @@
   cursor: pointer;
 }
 
+.sliderContainer {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.cardSlider {
+  display: flex;
+  gap: 24px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  width: 100%;
+}
+
+.cardSlider::-webkit-scrollbar {
+  display: none;
+}
+
 .cardGrid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
   gap: 24px;
+}
+
+.arrow {
+  position: absolute;
+  z-index: 2;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 28px;
+  height: 28px;
+  border: none;
+  border-radius: 50%;
+  background-color: #34c94b;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.arrow:first-child {
+  left: -12px;
+}
+
+.arrow:last-child {
+  right: -12px;
 }
